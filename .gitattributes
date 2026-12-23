@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 Bernard Ladenthin <bernard.ladenthin@gmail.com>
+#
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+# Line ends: LF in the repository and on disk; batch files get CRLF on disk, cmd.exe needs it.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
