@@ -115,7 +115,7 @@ Settings → Branches → Protection rules before assuming it's in place.
 ## Current pin inventory (as of the 2026-08-07 audit)
 
 All four Maven repos below pin `org.jspecify:jspecify` (1.0.1) in
-`dependencyManagement` today; `org.checkerframework:checker-qual` (4.2.2)
+`dependencyManagement` today; `org.checkerframework:checker-qual` (4.5.0 on 2026-12-23)
 is pinned defensively in all four for the same reason (currently converged
 by coincidence, same latent shape jspecify had before it actually broke).
 
