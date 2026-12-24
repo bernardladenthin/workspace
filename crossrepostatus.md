@@ -413,7 +413,7 @@ freshness. See
 [`policies/dependency-convergence-pinning.md`](policies/dependency-convergence-pinning.md) for
 the pinning convention and the `DependencyConvergence` `excludedScopes` gotcha this surfaced.
 
-> **Resolved with net.ladenthin:llama 6.0.0 (srcmorph pins it since its 1.4.0); kept as the record of a
+> **Resolved with net.ladenthin:llama 6.0.0 (srcmorph pins it since its 1.3.0); kept as the record of a
 > failure no freshness sweep finds: one repo did not build at all.** srcmorph's `srcmorph/pom.xml` pins `<llama.version>5.2.0</llama.version>`
 > (commit `5b4abeb`, 2026-09-01, *"pin net.ladenthin:llama to the 5.2.0 release, not the
 > snapshot"*) — but **`net.ladenthin:llama` 5.2.0 was never published.** Central's newest is
