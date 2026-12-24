@@ -47,7 +47,7 @@ flag keeps the run clean on hosts without the LMDB native lib).
 
 | Setting | Value |
 |---|---|
-| `pitest-maven` | **1.25.9** (canonical pin: the tool matrix in [`../crossrepostatus.md`](../crossrepostatus.md)) |
+| `pitest-maven` | **1.31.1** (canonical pin: the tool matrix in [`../crossrepostatus.md`](../crossrepostatus.md)) |
 | `pitest-junit5-plugin` | **1.2.3** |
 | `<mutationThreshold>` | **100** (CI-enforced gate) |
 | `<timeoutConstant>` | **30000** |

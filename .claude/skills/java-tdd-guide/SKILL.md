@@ -404,7 +404,7 @@ try (LogCaptor captor = LogCaptor.forClass(Foo.class)) {
 }
 ```
 
-Verified in BAF (`LogCaptor` 2.12.6 declared at `pom.xml:84,847`; used
+Verified in BAF (`LogCaptor` 2.13.1, `logcaptor.version` in `pom.xml`; used
 in 5 test files) and jllama (`LoggingSmokeTest`).
 
 ---

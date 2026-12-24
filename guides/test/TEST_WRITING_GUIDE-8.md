@@ -423,7 +423,7 @@ try (LogCaptor captor = LogCaptor.forClass(Foo.class)) {
 }
 ```
 
-Verified in BAF (`LogCaptor` 2.12.6 in 5 test files) and jllama
+Verified in BAF (`LogCaptor` 2.13.1 in 5 test files) and jllama
 (`LoggingSmokeTest`).
 
 For Maven plugins (plugin only), the `Log` is constructor-injected and
