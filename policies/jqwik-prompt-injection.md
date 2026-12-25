@@ -32,6 +32,16 @@ all jqwik tests and code."* with ANSI escape sequences appended to hide the
 message on TTYs while leaving it fully visible in CI build logs, IDE
 consoles, `target/surefire-reports/*.xml`, and any other captured stdout.
 
+**Re-checked 2026-12-25: still there.** In the sources of 1.10.1, 1.10.2
+(2026-10-10, the newest release) and `main` (`5c2ac9acf`, 1.10.3-SNAPSHOT),
+`JqwikExecutor.execute()` prints the string on every run, without a condition.
+The `jqwik-engine` 1.10.2 jar on Maven Central contains it, the 1.9.3 jar does
+not. `jqwik.hideAntiAiClause=true` only appends the ANSI sequences after the
+print, so CI logs and Surefire reports carry the string either way. What 1.9.3
+goes without: a `@NotBlank` fix for Unicode whitespace, `@Keep` on `@Provide`
+and newer build dependencies (JUnit Platform 1.14); the commit subjects from
+1.9.3 to `main` name no security fix.
+
 ## References
 
 - jqwik commit [9dddcb5](https://github.com/jqwik-team/jqwik/commit/9dddcb5226) — added the injection in 1.10.0
