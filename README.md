@@ -30,6 +30,7 @@ policies/dependency-license-review.md    FOSSA evidence and runtime notice distr
 policies/javadoc-conventions.md          HTML-entity rules for Javadoc
 policies/spotbugs-suppressions.md        spotbugs-exclude.xml maintenance
 policies/jqwik-prompt-injection.md       jqwik pin + incident note
+policies/file-timestamps.md              Comparing file modification times (every repo, every language)
 policies/code-quality-todos.md           Recurring per-repo audits
 workflows/pull-request-workflow.md       gh / MCP PR steps
 templates/CLAUDE.md.template             Standard per-repo CLAUDE.md

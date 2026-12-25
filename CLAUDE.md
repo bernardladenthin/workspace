@@ -19,7 +19,8 @@ One non-Java folder remains: [`llama.cpp/projects/logo/`](llama.cpp/projects/log
 the logo and app-icon generator for java-llama.cpp and srcmorph.
 
 **Everything below — the guides, the policies, the Java version tier,
-the `java-tdd-guide` skill — applies to the Java tier only.**
+the `java-tdd-guide` skill — applies to the Java tier only.** The one exception is
+[`policies/file-timestamps.md`](policies/file-timestamps.md), which applies to every repository.
 
 This repo carries **no production code and no build system** of its
 own. It is read by AI assistants and human contributors as the single
@@ -45,6 +46,7 @@ policies/release-asset-scripts.md        Shared asset collector, publication gat
 policies/publication-preflight.md        Pointer: the signed publication is documented in bernardladenthin/actions
 policies/dependency-license-review.md    FOSSA evidence and runtime notice distribution
 policies/git-checkout-credentials.md    Checkout credential persistence and explicit authentication for release Git/API operations
+policies/file-timestamps.md              Comparing modification times: a time cut to whole seconds is not a change (every repo, every language)
 policies/code-quality-todos.md           Recurring per-repo audits
 policies/ci-test-diagnostics.md          Test-JVM heap (-Xmx2g, no -Xms) + crash-dump CI standard
 policies/ci-artifact-timeouts.md         Artifact upload/download steps time out after vars.ARTIFACT_TIMEOUT_MINUTES (default 20)
